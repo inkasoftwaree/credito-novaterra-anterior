@@ -1,0 +1,29 @@
+﻿@model PersonaModel
+@{ Layout = null; 
+
+
+}
+
+@await Component.InvokeAsync("ModalPageTitle", new TitleModalModel()
+{
+    TxTitle = "Credenciales",
+    TxDescription = "Actualizar credenciales",
+    BreadCrumbModalItemList = new List<BreadCrumbModalItemModel>() { new BreadCrumbModalItemModel() {TxTitle = @Model.NoNombreCompleto}
+    }
+})
+
+<form class="row gy-4" data-codigo='@Html2.Codigo(new { Model.CoEmpresa,Model.Permiso?.CoPermiso, Model.CoPersona, Model.CoEstadoPagina })' id="FrmPermisoGetById">
+    <div class="fw-bolder fs-3 mb-5">Credenciales</div>
+    <label class="col-lg-2 form-label" for="NoUsuario">Usuario:</label>
+    <div class="col-lg-4">
+        <input type="text" class="form-control" id="NoUsuario" name="NoUsuario" value="@Model.Permiso?.NoUsuario" required="required" />
+    </div>
+    <label class="col-lg-2 form-label" for="NoClave">Clave:</label>
+    <div class="col-lg-4">
+        <input type="text" class="form-control " id="NoClave" name="NoClave" value="@Model.Permiso?.NoClave" required="required" />
+    </div>
+    @if (Model.Permiso !=null)
+    {
+        <div id="Inject@("ModuloUsuario")Container" class="pt-2"> </div>
+    }
+</form>

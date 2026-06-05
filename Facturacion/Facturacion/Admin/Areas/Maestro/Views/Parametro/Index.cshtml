@@ -1,0 +1,84 @@
+﻿@model ParametroModel
+@{
+    ViewBag.Title = Yo.Empresa.NoEmpresaCorto + " - Parametros";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    ContentModel Content = new()
+            {
+                Id = "Parametro",
+                Title = new() { TxTitle = "Parametros", TxDescription = "Configuración de parametros" },
+
+            };
+
+    Content.Toolbar = new()
+            {
+                Filter = new()
+            };
+}
+
+
+@section filterheader {
+
+    @if (ViewBag.Rol == "Admin")
+    {
+        <div class="mb-10">
+            <label for="CoEmpresa" class="form-label fw-bold required">Empresa:</label>
+            <div>
+                <select id="CoEmpresa" name="CoEmpresa" data-mz-name-field="NoEmpresa" required data-type="int" class="form-select " asp-items="@ViewBag.EmpresaCol">
+                    <option></option>
+                </select>
+            </div>
+        </div>
+        <div class="mb-10">
+            <label class="form-label fw-bold required">Módulo:</label>
+            <div>
+                <select id="CoModulo" name="CoModulo" data-mz-name-field="NoModulo" required data-type="int" class="form-select ">
+                    <option value=""></option>
+                </select>
+            </div>
+        </div>
+    }
+    else if (ViewBag.Rol == "User")
+    {
+        <input type="hidden" name="NoEmpresa" id="NoEmpresa" value="@Yo.Empresa.NoEmpresa" data-mz-type-field="int" data-mz-name-field="CoEmpresa" data-mz-value-field="@Yo.CoEmpresa" />
+        <div class="mb-10">
+            <label class="form-label fw-bold required">Módulo:</label>
+            <div>
+                <select id="CoModulo" name="CoModulo" data-mz-name-field="NoModulo" required data-type="int" class="form-select" asp-items="@ViewBag.EmpresaModuloLst">
+                    <option value=""></option>
+                </select>
+            </div>
+        </div>
+    }
+}
+
+    @{
+    ViewBag.Content = Content;
+}
+
+
+<div class="card" id="Content@(Content.Id)Container">
+    <div class="card-header border-0 pt-6">
+        <div class="card-title">
+            <div class="d-flex align-items-center position-relative my-1">
+                @(new IconModel(IconType.General.Gen021) { OtherCss = "position-absolute ms-4" }.Get())
+                <input type="text" id="NoParametro" name="NoParametro" class="form-control  w-250px ps-15" placeholder="Nombre parametro" />
+            </div>
+        </div>
+        <div class="card-toolbar">
+            <div class="d-flex justify-content-end" data-kt-customer-table-toolbar="base">
+                <button type="button" id="Btn@(Content.Id)Exportar" skin="export" is="mz-button"></button>
+            </div>
+        </div>
+    </div>
+    <div id="All@(Content.Id)Container" class="card-body">
+    </div>
+</div>
+
+
+@section scripts {
+    <script src="~/js/area/maestro/parametro/index.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        parametro.init("@ViewBag.Rol");
+    </script>
+}

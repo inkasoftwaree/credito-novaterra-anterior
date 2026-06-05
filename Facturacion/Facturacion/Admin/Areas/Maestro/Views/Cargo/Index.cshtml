@@ -1,0 +1,152 @@
+﻿@model CargoModel
+@{
+    ViewBag.Title = Yo.Empresa.NoEmpresaCorto + " - Cargos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ContentModel Content = new()
+            {
+                Id = "Cargo",
+                Title = new() { TxTitle = "Cargos", TxDescription = "Mantenimientos de Cargos" },
+                Toolbar = new()
+                {
+                    Filter = new()
+                }
+            };
+    ViewBag.Content = Content;
+}
+
+@section filterheader {
+    <div class="mb-10">
+        <label for="CoEntidad" class="form-label fw-bold"> Entidad:</label>
+        <div>
+            <select id="CoEntidad" name="CoEntidad" data-mz-name-field="NoEntidad" data-type="int" required class="form-select" asp-items="@ViewBag.EntidadLst">
+                <option value=""></option>
+            </select>
+        </div>
+    </div>
+}
+
+
+    <div class="card" id="Content@(Content.Id)Container">
+        <div class="card-header border-0 pt-6">
+            <div class="card-title">
+                <div class="d-flex align-items-center position-relative my-1">
+                    @(new IconModel(IconType.General.Gen021) { OtherCss = "position-absolute ms-4" }.Get())
+                <input type="text" id="NoCargo" name="NoCargo" class="form-control w-250px ps-15" placeholder="Nombre cargo" />
+            </div>
+        </div>
+        <div class="card-toolbar">
+            <div class="d-flex justify-content-end">
+                <button type="button" id="Btn@(Content.Id)Exportar" skin="export" is="mz-button"></button>
+                <button type="button" id="Btn@(Content.Id)Nuevo" accesskey="N" data-codigo='@Html2.Codigo(new {CoEstadoPagina = EnuCommon.CoEstadoPagina.Nuevo })' skin="new" is="mz-button"></button>
+            </div>
+        </div>
+    </div>
+    <div id="All@(Content.Id)Container" class="card-body"></div>
+</div>
+
+
+@section scripts {
+    <script type="text/javascript">
+
+        (function (xyz, undefined) {
+            let ctn = new prefijElementStandart("Cargo");
+            let winCargo;
+
+            let filter = param => {
+                let data = extend(param, toJson(ctn.filterHeader));
+                getV('Maestro/Cargo/Title', { d: data }).then(d => {
+                    if (nvl(d, null) !== null) {
+                        _(ctn.title).html(d);
+                        xyz.getAll();
+                        _(ctn.container).fadeIn();
+                    } else {
+                        _(ctn.container).fadeOut();
+                    }
+                });
+            };
+
+            xyz.init = () => {
+                _(ctn.container).hide();
+
+                _(ctn.containerY("NoCargo")).on("keypress", getAll2);
+                _(ctn.containerY("BtnCargoNuevo")).on("click", xyz.getById);
+
+                _(ctn.filterHeaderFilter).on("click", filter);
+                _(ctn.filterHeaderReset).on("click", () => { _(ctn.all).html(" "); _(ctn.container).fadeOut(); });
+
+
+                xyz.getAll();
+            };
+
+            let getAll2 = (data, e) => {
+                let code = e.keyCode || e.which;
+                if (code === 13) {
+                    e.preventDefault();
+                    xyz.getAll();
+                }
+            };
+
+            xyz.getAll = param => {
+                let data = extend(toJson(ctn.breadCrumb), param);
+                data.NoCargo = _(ctn.containerY("NoCargo"))[0].value;
+                getV("Maestro/Cargo/GetAll", { d: data }).then(d => {
+                    MzCmd("cargo",
+                        {
+                            ctn: ctn,
+                            all: "getAll",
+                            view: d,
+                            list: [["state", "updateState"], ["delete", "delete"], ["edit", "getById"]]
+                        });
+                });
+            };
+
+            xyz.getById = filter => {
+                let data = extend(toJson(ctn.breadCrumb), filter);
+                getV("Maestro/Cargo/GetById", { d: data }).then(d => {
+                    winCargo = new MzWin(d,
+                        {
+                            id: "CargoGetById",
+                            //title: "Cargo",
+                            //size: mz.sizeModal.full,
+                            saveButton: {
+                                function: ctn.nameSpace + "insertAndUpdate"
+                            },
+                            activePlugin: {
+                                formList: ["FrmCargoGetById"],
+                                validateForm: true
+                            }
+                        });
+                });
+            };
+
+            xyz.insertAndUpdate = () => {
+                if (winCargo.getValidateForm().valid()) {
+                    let data = toJson("#FrmCargoGetById");
+                    postV("Maestro/CargoApi/" + saveState(data), { d: data, ws: mz.Maestro.api, ctn: ctn }).then(item => {
+                        msgExito();
+                        xyz.getById(item);
+                        xyz.getAll();
+                    });
+                }
+            };
+
+            xyz.delete = x => {
+                postV("Maestro/CargoApi/Delete", { d: x, ws: mz.Maestro.api }).then(item => {
+                    msgExito("Se elimino el registro.");
+                    xyz.getAll();
+                });
+            };
+
+            xyz.updateState = x => {
+                postV("Maestro/CargoApi/UpdateState", { d: x, ws: mz.Maestro.api }).then(item => {
+                    msgExito();
+                    xyz.getAll();
+                });
+            };
+
+        }(window.cargo = window.xyz || {}));
+
+        cargo.init();
+
+    </script>
+}

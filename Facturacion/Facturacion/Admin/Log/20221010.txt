@@ -1,0 +1,66 @@
+Object reference not set to an instance of an object. 16:15:48
+Status: 500
+Instance: /Maestro/Persona/GetById
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-16595faf1a1286873d70aad3a79c1ede-585de61b771a50f1-00
+Object reference not set to an instance of an object. 16:29:18
+Status: 500
+Instance: /Maestro/Persona/GetById
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-587a410af217bfdd343a9f0ab52f3ae5-4edfd1b0bbbd1a58-00
+Object reference not set to an instance of an object. 16:29:40
+Status: 500
+Instance: /Maestro/Persona/GetById
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-0b4d5b51d24f8271ad93b0672fe47375-135a4bbfe717c774-00
+Object reference not set to an instance of an object. 16:30:03
+Status: 500
+Instance: /Maestro/Persona/GetById
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-fb7745dc4f755d867e615b903ec610ed-6c3d3288c7cbfdf0-00
+Object reference not set to an instance of an object. 16:30:36
+Status: 500
+Instance: /Maestro/Persona/GetById
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-8e720da390bf45ad97d21b0624b541cf-f3663a80fb86810b-00
+Object reference not set to an instance of an object. 16:32:34
+Status: 500
+Instance: /Maestro/Persona/GetById
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-b728a8c07f31e6d3bac132737e6c53ca-6f20b84653d6efdd-00

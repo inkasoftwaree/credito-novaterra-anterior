@@ -1,0 +1,39 @@
+﻿@model ModuloUsuarioModel
+@{
+    Layout = null;
+}
+<form class="row gy-4" data-codigo='@Html2.Codigo(new {Model.CoEmpresa, Model.CoModuloUsuario, Model.CoPersona, Model.CoEstadoPagina})' id="FrmModuloUsuarioGetById">
+    <label class="col-md-3 form-label" for="CoModulo"> Módulo:</label>
+    <div class="col-md-9">
+        @if (Model.CoEstadoPagina == EnuCommon.CoEstadoPagina.Nuevo)
+        {
+            <select asp-for="CoModulo" data-type="int" class="form-select " required="required" asp-items="@ViewBag.EmpresaModuloCol">
+                <option value="">.:Seleccionar:.</option>
+            </select>
+        }
+        else
+        {
+            <input type="text" class="form-control form-control-solid" readonly="readonly" value="@Model.NoModulo">
+            <input type="hidden" asp-for="CoModulo" />
+        }
+    </div>
+
+    <label class="col-md-3 form-label" for="CoPerfil"> Perfil:</label>
+    <div class="col-md-9">
+        <select asp-for="CoPerfil" data-type="int" class="form-select " required="required" asp-items="@ViewBag.PerfilCol">
+            <option value=""></option>
+        </select>
+    </div>
+    <label class="col-md-3 form-label" for="FeExpiracion"> Fecha Expira:</label>
+    <div class="col-md-9">
+        <div class="input-group mb-3">
+            <div class="input-group-text">
+                <input class="form-check-input mt-0" id="ChkExpiracion" name="ChkExpiracion" type="checkbox" @(@Model.FeExpiracion.NoNulo()?"checked=checked":"")>
+            </div>
+            <input @(@Model.FeExpiracion.EsNulo()?"disabled=disabled":"") type="date" class="form-control " id="FeExpiracion" name="FeExpiracion" value="@Model.FeExpiracion.InputFecha()[0]" />
+        </div>
+
+        
+    </div>
+
+</form>

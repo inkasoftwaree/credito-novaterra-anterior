@@ -1,0 +1,33 @@
+Value cannot be null. (Parameter 'source') 17:50:01
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: System.ArgumentNullException: Value cannot be null. (Parameter 'source')
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-c0abd66dee82a944e5f7157d937a7ce8-795a657de40c65d0-00
+Value cannot be null. (Parameter 'source') 17:50:46
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: System.ArgumentNullException: Value cannot be null. (Parameter 'source')
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-dbd545ea440d9296f10258238d6a52f0-744761f86f66a9c0-00
+Object reference not set to an instance of an object. 18:04:03
+Status: 500
+Instance: /General/Page404
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 226
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-cb089a0a12bee3d9cfb0d6c7226957f2-44cdeca2346cc369-00

@@ -1,0 +1,292 @@
+Object reference not set to an instance of an object. 19:05:11
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-6ac908194ac71417d082cd8669f0feca-d3a6421d846b3db1-00
+Object reference not set to an instance of an object. 19:05:57
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-051851e05c748001198b1442cd7bfe14-70c4f5467d2c3d3c-00
+Object reference not set to an instance of an object. 19:11:28
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-c53b67c65f81b81bd8efc683ae2cb1b8-6edd317871c32312-00
+Object reference not set to an instance of an object. 19:16:28
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-d63fe182ed2b02b6d1a8e3bc9fc437b2-4fd481902fca09d7-00
+Object reference not set to an instance of an object. 19:17:01
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-ea10a881ed5e22297e7badc2ac42607e-63d0b5e090c4894a-00
+Object reference not set to an instance of an object. 19:18:34
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-b3a55c769d77fd9a4484dbfa890f9423-d38e028908d88478-00
+Object reference not set to an instance of an object. 19:20:47
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-b08092a2a0baa5154aaa60ca2261cad1-aa21c48e0c802e97-00
+Object reference not set to an instance of an object. 19:22:15
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-be92dd01f8958c30e375065704699433-aedfb08a397c7fa3-00
+The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout. 19:23:34
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: Polly.Timeout.TimeoutRejectedException: The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: The I/O operation has been aborted because of either a thread exit or an application request..
+ ---> System.Net.Sockets.SocketException (995): The I/O operation has been aborted because of either a thread exit or an application request.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.<CheckUsabilityOnScavenge>g__ReadAheadWithZeroByteReadAsync|45_0()
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.PolicyHttpMessageHandler.SendCoreAsync(HttpRequestMessage request, Context context, CancellationToken cancellationToken)
+   at Polly.Timeout.AsyncTimeoutEngine.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Func`2 timeoutProvider, TimeoutStrategy timeoutStrategy, Func`5 onTimeoutAsync, Boolean continueOnCapturedContext)
+   --- End of inner exception stack trace ---
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-23960ea776db070e42712d3771add1b3-bd2cc5ceba0ad279-00
+The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout. 19:34:09
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: Polly.Timeout.TimeoutRejectedException: The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: The I/O operation has been aborted because of either a thread exit or an application request..
+ ---> System.Net.Sockets.SocketException (995): The I/O operation has been aborted because of either a thread exit or an application request.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.PolicyHttpMessageHandler.SendCoreAsync(HttpRequestMessage request, Context context, CancellationToken cancellationToken)
+   at Polly.Timeout.AsyncTimeoutEngine.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Func`2 timeoutProvider, TimeoutStrategy timeoutStrategy, Func`5 onTimeoutAsync, Boolean continueOnCapturedContext)
+   --- End of inner exception stack trace ---
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-ed742d6e697d36838cdabc732f3b3e41-7bac44dcbd07941f-00
+Value cannot be null. (Parameter 'source') 22:11:58
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: System.ArgumentNullException: Value cannot be null. (Parameter 'source')
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-05962ba127c4c134c13bb77318b21be7-7fcdc235b74dad34-00
+Value cannot be null. (Parameter 'source') 22:12:33
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: System.ArgumentNullException: Value cannot be null. (Parameter 'source')
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-bc0355075704cfa134aad58c7519b5d6-bf46ff36b48db806-00
+Value cannot be null. (Parameter 'source') 22:13:37
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: System.ArgumentNullException: Value cannot be null. (Parameter 'source')
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-386cf90a20e3d6f9047355e378f1e9a7-dfd45d247f8a57d5-00
+The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout. 22:27:20
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: Polly.Timeout.TimeoutRejectedException: The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: The I/O operation has been aborted because of either a thread exit or an application request..
+ ---> System.Net.Sockets.SocketException (995): The I/O operation has been aborted because of either a thread exit or an application request.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.InitialFillAsync(Boolean async)
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.PolicyHttpMessageHandler.SendCoreAsync(HttpRequestMessage request, Context context, CancellationToken cancellationToken)
+   at Polly.Timeout.AsyncTimeoutEngine.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Func`2 timeoutProvider, TimeoutStrategy timeoutStrategy, Func`5 onTimeoutAsync, Boolean continueOnCapturedContext)
+   --- End of inner exception stack trace ---
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-f7b75d2f137ea14fce632c15151be903-67d20c3d7282bf47-00
+The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout. 22:29:38
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: Polly.Timeout.TimeoutRejectedException: The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: The I/O operation has been aborted because of either a thread exit or an application request..
+ ---> System.Net.Sockets.SocketException (995): The I/O operation has been aborted because of either a thread exit or an application request.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.PolicyHttpMessageHandler.SendCoreAsync(HttpRequestMessage request, Context context, CancellationToken cancellationToken)
+   at Polly.Timeout.AsyncTimeoutEngine.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Func`2 timeoutProvider, TimeoutStrategy timeoutStrategy, Func`5 onTimeoutAsync, Boolean continueOnCapturedContext)
+   --- End of inner exception stack trace ---
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-3748da15a37d992a01987bac10a27f40-44d5bb44a5da94af-00
+Object reference not set to an instance of an object. 22:32:08
+Status: 500
+Instance: /General/Page404
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 226
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-ee39f9ca72581c46e9208442f6c783e6-feefcb2d284e2dce-00
+The request matched multiple endpoints. Matches: 
+
+Mozo.Resource.Controllers.AccountController.Login (Mozo.Resource)
+Mozo.Resource.Controllers.AccountController.LoginSignUp (Mozo.Resource)
+Mozo.Resource.Controllers.AccountController.Login (Mozo.Resource) 22:57:35
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+Mozo.Resource.Controllers.AccountController.Login (Mozo.Resource)
+Mozo.Resource.Controllers.AccountController.LoginSignUp (Mozo.Resource)
+Mozo.Resource.Controllers.AccountController.Login (Mozo.Resource)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(CandidateState[] candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, CandidateState[] candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, CandidateState[] candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Builder.UseExtensions.<>c__DisplayClass0_2.<Use>b__2()
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-5625c9c3575556afa1a7a4994b57890c-1e43c34ddef4d306-00
+The request matched multiple endpoints. Matches: 
+
+Mozo.Resource.Controllers.AccountController.Login (Mozo.Resource)
+Mozo.Resource.Controllers.AccountController.LoginSignUp (Mozo.Resource)
+Mozo.Resource.Controllers.AccountController.Login (Mozo.Resource) 23:03:17
+Status: 500
+Instance: /Account/Login
+Type: internal-server-error
+Detail: Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+Mozo.Resource.Controllers.AccountController.Login (Mozo.Resource)
+Mozo.Resource.Controllers.AccountController.LoginSignUp (Mozo.Resource)
+Mozo.Resource.Controllers.AccountController.Login (Mozo.Resource)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(CandidateState[] candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, CandidateState[] candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, CandidateState[] candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Builder.UseExtensions.<>c__DisplayClass0_2.<Use>b__2()
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in D:\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-03f5783c63501c4cc742050d1761c7cf-7ac498d8cb228a38-00

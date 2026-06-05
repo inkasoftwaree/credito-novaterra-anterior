@@ -1,0 +1,84 @@
+The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout. 14:34:58
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: Polly.Timeout.TimeoutRejectedException: The delegate executed asynchronously through TimeoutPolicy did not complete within the timeout.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.PolicyHttpMessageHandler.SendCoreAsync(HttpRequestMessage request, Context context, CancellationToken cancellationToken)
+   at Polly.Timeout.AsyncTimeoutEngine.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Func`2 timeoutProvider, TimeoutStrategy timeoutStrategy, Func`5 onTimeoutAsync, Boolean continueOnCapturedContext)
+   --- End of inner exception stack trace ---
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-c73603d9ec61a672ba54e58ed2f82261-431c561f07bf0cd4-00
+Internal Server Error 14:44:38
+Status: 500
+Instance: /Mozo.ApiMaestro/PersonaApi/GetAll
+Type: 
+Detail: Internal Server Error - /Mozo.ApiMaestro/PersonaApi/GetAll
+Internal Server Error 14:44:47
+Status: 500
+Instance: /Mozo.ApiMaestro/PersonaApi/GetAll
+Type: 
+Detail: Internal Server Error - /Mozo.ApiMaestro/PersonaApi/GetAll
+Failure sending mail. 15:44:17
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.Net.Sockets.SocketException (11001): Host desconocido.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.TaskToApm.End(IAsyncResult asyncResult)
+   at System.Net.Sockets.TcpClient.EndConnect(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.InitializeConnectionCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-602eb856ab6fdf87e657b08fd2252476-f745147da8ba7447-00
+Failure sending mail. 15:49:18
+Status: 500
+Instance: /Account/SignUp
+Type: internal-server-error
+Detail: System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.Net.Sockets.SocketException (11001): Host desconocido.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.TaskToApm.End(IAsyncResult asyncResult)
+   at System.Net.Sockets.TcpClient.EndConnect(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.InitializeConnectionCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 134
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__8_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 202
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-73e973c1dfb47b4708274b1a7f658663-58c7ad47937c8ab9-00

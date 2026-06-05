@@ -1,0 +1,26 @@
+﻿@model ParametroModel
+@{
+    Layout = null;
+}
+<form class="row gy-4" data-codigo='@Html2.Codigo( new {Model.CoEmpresa, Model.CoModulo, Model.CoModuloParametro,  Model.CoParametro, Model.CoEstadoPagina})' id="FrmParametroGetById">
+    <label class="col-md-3 form-label" for="NuOrden">Orden</label>
+    <div class="col-md-9">
+        <input type="number" class="form-control form-control-solid" asp-for="NuOrden" readonly="readonly" />
+    </div>
+
+    <label class="col-md-3 form-label" for="NoCampo">Descripción</label>
+    <div class="col-md-9">
+        <input class="form-control form-control-solid" asp-for="NoCampo" readonly="readonly" />
+    </div>
+
+    <label class="col-md-3 form-label" for="TxDescripcion">Descripción</label>
+    <div class="col-md-9">
+        <input class="form-control form-control-solid" asp-for="TxDescripcion" readonly="readonly" />
+    </div>
+
+    <label class="col-md-3 form-label required" for="NoValor">Valor</label>
+    <div class="col-md-9">
+        <textarea id="NoValor" name="NoValor" rows="4" maxlength="300" class="form-control" required="required">@Model.NoValor</textarea>
+    </div>
+
+</form>

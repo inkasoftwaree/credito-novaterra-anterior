@@ -1,0 +1,259 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows10.0.19041.0</TargetFramework>
+    <!--<TargetFramework>net7.0-windows</TargetFramework>-->
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Platforms>AnyCPU;x64</Platforms>
+    <Product>TODO</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Credito\CambioTitularidad\**" />
+    <Compile Remove="Credito\DocPago\**" />
+    <Compile Remove="Facturacion\**" />
+    <Compile Remove="Inventario\**" />
+    <Compile Remove="Maestro\**" />
+    <Compile Remove="Report\**" />
+    <Compile Remove="Seguridad\**" />
+    <EmbeddedResource Remove="Credito\CambioTitularidad\**" />
+    <EmbeddedResource Remove="Credito\DocPago\**" />
+    <EmbeddedResource Remove="Facturacion\**" />
+    <EmbeddedResource Remove="Inventario\**" />
+    <EmbeddedResource Remove="Maestro\**" />
+    <EmbeddedResource Remove="Report\**" />
+    <EmbeddedResource Remove="Seguridad\**" />
+    <None Remove="Credito\CambioTitularidad\**" />
+    <None Remove="Credito\DocPago\**" />
+    <None Remove="Facturacion\**" />
+    <None Remove="Inventario\**" />
+    <None Remove="Maestro\**" />
+    <None Remove="Report\**" />
+    <None Remove="Seguridad\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Credito\CuotaProceso\Control\CtrCuotaProceso.cs" />
+    <Compile Remove="Credito\CuotaProceso\Control\CtrCuotaProceso.Designer.cs" />
+    <Compile Remove="Credito\Cuota\FrmCuotaGetById - Copia.cs" />
+    <Compile Remove="Credito\Cuota\FrmCuotaGetById - Copia.Designer.cs" />
+    <Compile Remove="Credito\Plano\MzPlano - Copia.cs" />
+    <Compile Remove="Credito\Plano\MzPlano - Copia.Designer.cs" />
+    <Compile Remove="Credito\Plano\UcPlano - Copia.cs" />
+    <Compile Remove="Credito\Plano\UcPlano - Copia.Designer.cs" />
+    <Compile Remove="Credito\Venta\FrmVentaAdd.cs" />
+    <Compile Remove="Credito\Venta\FrmVentaAdd.Designer.cs" />
+    <Compile Remove="Credito\Venta\FrmVentaEstReg.cs" />
+    <Compile Remove="Credito\Venta\FrmVentaEstReg.Designer.cs" />
+    <Compile Remove="Credito\Venta\FrmVentaGetById - Copia.cs" />
+    <Compile Remove="Credito\Venta\FrmVentaGetById - Copia.Designer.cs" />
+    <Compile Remove="FormBase.cs" />
+    <Compile Remove="Helper\CadCommands.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Remove="Credito\CuotaProceso\Control\CtrCuotaProceso.resx" />
+    <EmbeddedResource Remove="Credito\Cuota\FrmCuotaGetById - Copia.resx" />
+    <EmbeddedResource Remove="Credito\Plano\MzPlano - Copia.resx" />
+    <EmbeddedResource Remove="Credito\Plano\UcPlano - Copia.resx" />
+    <EmbeddedResource Remove="Credito\Venta\FrmVentaAdd.resx" />
+    <EmbeddedResource Remove="Credito\Venta\FrmVentaEstReg.resx" />
+    <EmbeddedResource Remove="Credito\Venta\FrmVentaGetById - Copia.resx" />
+    <EmbeddedResource Remove="FormBase.resx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Credito\DocPago\FrmDocPagoGetById.cs" />
+    <Compile Include="Credito\DocPago\FrmDocPagoGetById.Designer.cs" />
+    <Compile Include="Facturacion\CompraDetalle\FrmCompraDetalleGetById.cs" />
+    <Compile Include="Facturacion\CompraDetalle\FrmCompraDetalleGetById.Designer.cs" />
+    <Compile Include="Facturacion\Compra\FrmCompraGetById.cs" />
+    <Compile Include="Facturacion\Compra\FrmCompraGetById.Designer.cs" />
+    <Compile Include="Facturacion\Compra\FrmCompraGetById_CompraDetalle.cs" />
+    <Compile Include="Facturacion\Compra\FrmCompraIndex.cs" />
+    <Compile Include="Facturacion\Compra\FrmCompraIndex.Designer.cs" />
+    <Compile Include="Facturacion\Correlativo\FrmCorrelativoGetById.cs" />
+    <Compile Include="Facturacion\Correlativo\FrmCorrelativoGetById.Designer.cs" />
+    <Compile Include="Facturacion\Correlativo\FrmCorrelativoIndex.cs" />
+    <Compile Include="Facturacion\Correlativo\FrmCorrelativoIndex.Designer.cs" />
+    <Compile Include="Inventario\Almacen\FrmAlmacenGetById.cs" />
+    <Compile Include="Inventario\Almacen\FrmAlmacenGetById.Designer.cs" />
+    <Compile Include="Inventario\Almacen\FrmAlmacenIndex.cs" />
+    <Compile Include="Inventario\Almacen\FrmAlmacenIndex.Designer.cs" />
+    <Compile Include="Inventario\ArticuloNorma\FrmArticuloNormaGetById.cs" />
+    <Compile Include="Inventario\ArticuloNorma\FrmArticuloNormaGetById.Designer.cs" />
+    <Compile Include="Inventario\ArticuloPrecio\FrmArticuloPrecioGetById.cs" />
+    <Compile Include="Inventario\ArticuloPrecio\FrmArticuloPrecioGetById.Designer.cs" />
+    <Compile Include="Inventario\ArticuloStock\FrmArticuloStockGetById.cs" />
+    <Compile Include="Inventario\ArticuloStock\FrmArticuloStockGetById.Designer.cs" />
+    <Compile Include="Inventario\Articulo\Control\FrmArticuloSearch.cs" />
+    <Compile Include="Inventario\Articulo\Control\FrmArticuloSearch.Designer.cs" />
+    <Compile Include="Inventario\Articulo\Control\MzArticuloBusca.cs" />
+    <Compile Include="Inventario\Articulo\Control\MzArticuloBusca.Designer.cs" />
+    <Compile Include="Inventario\Articulo\FrmArticuloGetById.cs" />
+    <Compile Include="Inventario\Articulo\FrmArticuloGetById.Designer.cs" />
+    <Compile Include="Inventario\Articulo\FrmArticuloGetById_Almacen.cs" />
+    <Compile Include="Inventario\Articulo\FrmArticuloGetById_TipoPrecio.cs" />
+    <Compile Include="Inventario\Articulo\FrmArticuloIndex.cs" />
+    <Compile Include="Inventario\Articulo\FrmArticuloIndex.Designer.cs" />
+    <Compile Include="Inventario\Clase\FrmClaseGetById.cs" />
+    <Compile Include="Inventario\Clase\FrmClaseGetById.Designer.cs" />
+    <Compile Include="Inventario\Clase\FrmClaseGetById_ArticuloNorma.cs" />
+    <Compile Include="Inventario\Familia\FrmFamiliaGetById.cs" />
+    <Compile Include="Inventario\Familia\FrmFamiliaGetById.Designer.cs" />
+    <Compile Include="Inventario\Familia\FrmFamiliaGetById_Clase.cs" />
+    <Compile Include="Inventario\Familia\FrmFamiliaIndex.cs" />
+    <Compile Include="Inventario\Familia\FrmFamiliaIndex.Designer.cs" />
+    <Compile Include="Inventario\Marca\Control\MzMarca.cs" />
+    <Compile Include="Inventario\Marca\Control\MzMarca.Designer.cs" />
+    <Compile Include="Inventario\Marca\FrmMarcaGetById.cs" />
+    <Compile Include="Inventario\Marca\FrmMarcaGetById.Designer.cs" />
+    <Compile Include="Inventario\Marca\FrmMarcaIndex.cs" />
+    <Compile Include="Inventario\Marca\FrmMarcaIndex.Designer.cs" />
+    <Compile Include="Maestro\Persona\Control\PersonaBusca.cs" />
+    <Compile Include="Maestro\Persona\Control\PersonaBusca.Designer.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaGetById.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaGetById.Designer.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaGetById_Contacto.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaGetById_Contrato.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaGetById_Descendiente.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaGetById_Rol.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaIndex.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaIndex.Designer.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaSearch.cs" />
+    <Compile Include="Maestro\Persona\FrmPersonaSearch.Designer.cs" />
+    <Compile Include="Maestro\Reporte\Persona\RptPersona.cs" />
+    <Compile Include="Maestro\TelCor\FrmTelCorGetById.cs" />
+    <Compile Include="Maestro\TelCor\FrmTelCorGetById.Designer.cs" />
+    <Compile Include="Maestro\Tipo\Control\MzTipo.cs" />
+    <Compile Include="Maestro\Tipo\Control\MzTipo.Designer.cs" />
+    <Compile Include="Maestro\Tipo\FrmSubTipoGetById.cs" />
+    <Compile Include="Maestro\Tipo\FrmSubTipoGetById.Designer.cs" />
+    <Compile Include="Maestro\Tipo\FrmTipoGetById.cs" />
+    <Compile Include="Maestro\Tipo\FrmTipoGetById.Designer.cs" />
+    <Compile Include="Maestro\Tipo\FrmTipoGetById_SubTipo.cs" />
+    <Compile Include="Maestro\Tipo\FrmTipoIndex.cs" />
+    <Compile Include="Maestro\Tipo\FrmTipoIndex.Designer.cs" />
+    <Compile Include="Seguridad\ConfigModulo\FrmCreditoConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\ConfigModulo\FrmCreditoConfig.Designer.cs" />
+    <Compile Include="Seguridad\ConfigModulo\FrmFacturacionConfig.cs" />
+    <Compile Include="Seguridad\ConfigModulo\FrmFacturacionConfig.Designer.cs" />
+    <Compile Include="Seguridad\Empresa\FrmEmpresaGetById.cs" />
+    <Compile Include="Seguridad\Empresa\FrmEmpresaGetById.Designer.cs" />
+    <Compile Include="Seguridad\Empresa\FrmEmpresaGetById_Modulos.cs" />
+    <Compile Include="Seguridad\Empresa\FrmEmpresaIndex.cs" />
+    <Compile Include="Seguridad\Empresa\FrmEmpresaIndex.Designer.cs" />
+    <Compile Include="Seguridad\Menu\FrmMenuGetById.cs" />
+    <Compile Include="Seguridad\Menu\FrmMenuGetById.Designer.cs" />
+    <Compile Include="Seguridad\Menu\FrmMenuIndex.cs" />
+    <Compile Include="Seguridad\Menu\FrmMenuIndex.Designer.cs" />
+    <Compile Include="Seguridad\ModuloUsuario\FrmModuloUsuarioGetById.cs" />
+    <Compile Include="Seguridad\ModuloUsuario\FrmModuloUsuarioGetById.Designer.cs" />
+    <Compile Include="Seguridad\Pagina\FrmPaginaGetById.cs" />
+    <Compile Include="Seguridad\Pagina\FrmPaginaGetById.Designer.cs" />
+    <Compile Include="Seguridad\PerfilPrivilegio\FrmPerfilPrivilegioIndex.cs" />
+    <Compile Include="Seguridad\PerfilPrivilegio\FrmPerfilPrivilegioIndex.Designer.cs" />
+    <Compile Include="Seguridad\Perfil\FrmPerfilGetById.cs" />
+    <Compile Include="Seguridad\Perfil\FrmPerfilGetById.Designer.cs" />
+    <Compile Include="Seguridad\Perfil\FrmPerfilIndex.cs" />
+    <Compile Include="Seguridad\Perfil\FrmPerfilIndex.Designer.cs" />
+    <Compile Include="Seguridad\Permiso\FrmPermisoGetById.cs" />
+    <Compile Include="Seguridad\Permiso\FrmPermisoGetById.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Credito\DocPago\FrmDocPagoGetById.resx" />
+    <EmbeddedResource Include="Facturacion\CompraDetalle\FrmCompraDetalleGetById.resx" />
+    <EmbeddedResource Include="Facturacion\Compra\FrmCompraGetById.resx" />
+    <EmbeddedResource Include="Facturacion\Compra\FrmCompraIndex.resx" />
+    <EmbeddedResource Include="Facturacion\Correlativo\FrmCorrelativoGetById.resx" />
+    <EmbeddedResource Include="Facturacion\Correlativo\FrmCorrelativoIndex.resx" />
+    <EmbeddedResource Include="Inventario\Almacen\FrmAlmacenGetById.resx" />
+    <EmbeddedResource Include="Inventario\Almacen\FrmAlmacenIndex.resx" />
+    <EmbeddedResource Include="Inventario\ArticuloNorma\FrmArticuloNormaGetById.resx" />
+    <EmbeddedResource Include="Inventario\ArticuloPrecio\FrmArticuloPrecioGetById.resx" />
+    <EmbeddedResource Include="Inventario\ArticuloStock\FrmArticuloStockGetById.resx" />
+    <EmbeddedResource Include="Inventario\Articulo\Control\FrmArticuloSearch.resx" />
+    <EmbeddedResource Include="Inventario\Articulo\Control\MzArticuloBusca.resx" />
+    <EmbeddedResource Include="Inventario\Articulo\FrmArticuloGetById.resx" />
+    <EmbeddedResource Include="Inventario\Articulo\FrmArticuloIndex.resx" />
+    <EmbeddedResource Include="Inventario\Clase\FrmClaseGetById.resx" />
+    <EmbeddedResource Include="Inventario\Familia\FrmFamiliaGetById.resx" />
+    <EmbeddedResource Include="Inventario\Familia\FrmFamiliaIndex.resx" />
+    <EmbeddedResource Include="Inventario\Marca\Control\MzMarca.resx" />
+    <EmbeddedResource Include="Inventario\Marca\FrmMarcaGetById.resx" />
+    <EmbeddedResource Include="Inventario\Marca\FrmMarcaIndex.resx" />
+    <EmbeddedResource Include="Maestro\Persona\Control\PersonaBusca.resx" />
+    <EmbeddedResource Include="Maestro\Persona\FrmPersonaGetById.resx" />
+    <EmbeddedResource Include="Maestro\Persona\FrmPersonaIndex.resx" />
+    <EmbeddedResource Include="Maestro\Persona\FrmPersonaSearch.resx" />
+    <EmbeddedResource Include="Maestro\TelCor\FrmTelCorGetById.resx" />
+    <EmbeddedResource Include="Maestro\Tipo\Control\MzTipo.resx" />
+    <EmbeddedResource Include="Maestro\Tipo\FrmSubTipoGetById.resx" />
+    <EmbeddedResource Include="Maestro\Tipo\FrmTipoGetById.resx" />
+    <EmbeddedResource Include="Maestro\Tipo\FrmTipoIndex.resx" />
+    <EmbeddedResource Include="Seguridad\ConfigModulo\FrmCreditoConfig.resx" />
+    <EmbeddedResource Include="Seguridad\ConfigModulo\FrmFacturacionConfig.resx" />
+    <EmbeddedResource Include="Seguridad\Empresa\FrmEmpresaGetById.resx" />
+    <EmbeddedResource Include="Seguridad\Empresa\FrmEmpresaIndex.resx" />
+    <EmbeddedResource Include="Seguridad\Menu\FrmMenuGetById.resx" />
+    <EmbeddedResource Include="Seguridad\Menu\FrmMenuIndex.resx" />
+    <EmbeddedResource Include="Seguridad\ModuloUsuario\FrmModuloUsuarioGetById.resx" />
+    <EmbeddedResource Include="Seguridad\Pagina\FrmPaginaGetById.resx" />
+    <EmbeddedResource Include="Seguridad\PerfilPrivilegio\FrmPerfilPrivilegioIndex.resx" />
+    <EmbeddedResource Include="Seguridad\Perfil\FrmPerfilGetById.resx" />
+    <EmbeddedResource Include="Seguridad\Perfil\FrmPerfilIndex.resx" />
+    <EmbeddedResource Include="Seguridad\Permiso\FrmPermisoGetById.resx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\AppComun\Mozo.Bl\Mozo.Model.csproj" />
+    <ProjectReference Include="..\..\AppComun\Mozo.Comun.Helper\Mozo.Comun.Helper.csproj" />
+    <ProjectReference Include="..\MaestroBusiness\Mozo.MaestroBusiness.csproj" />
+    <ProjectReference Include="..\Mozo.ContabilidadBussiness\Mozo.ContabilidadBusiness.csproj" />
+    <ProjectReference Include="..\Mozo.ContratoBusiness\Mozo.RrhhBusiness.csproj" />
+    <ProjectReference Include="..\Mozo.Control\Mozo.Control.csproj" />
+    <ProjectReference Include="..\Mozo.CreditoBusiness\Mozo.CreditoBusiness.csproj" />
+    <ProjectReference Include="..\Mozo.EmpresaBussiness\Mozo.EmpresaBusiness.csproj" />
+    <ProjectReference Include="..\Mozo.FacturacionBusiness\Mozo.FacturacionBusiness.csproj" />
+    <ProjectReference Include="..\Mozo.InventarioBusiness\Mozo.InventarioBusiness.csproj" />
+    <ProjectReference Include="..\PermisoBusiness\Mozo.SeguridadBusiness.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Credito\DocPagoAbogado\FrmDocPagoGetById.cs" />
+    <Compile Update="Credito\Lote\FrmLoteBloqueaGetById.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Credito\Plano\FrmGraphics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Credito\Plano\FrmPuntoGetById.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Credito\CuotaProceso\Control\" />
+    <Folder Include="Seguridad\Modulo\" />
+  </ItemGroup>
+
+</Project>

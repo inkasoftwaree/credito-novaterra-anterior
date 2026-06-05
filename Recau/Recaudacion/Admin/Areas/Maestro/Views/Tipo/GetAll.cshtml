@@ -1,0 +1,73 @@
+﻿@model Paging<TipoModel>
+@{
+    Layout = null;
+    TipoModel Grupo = Model.FirstOrDefault();
+}
+@if (Model.Any())
+{
+
+    <div mz-grid="head">
+        <div class="col-md-1">Orden</div>
+        <div class="col-md-9">Nombre</div>
+        <div class="col-md-1">Color</div>
+        <div class="col-md-1"></div>
+    </div>
+
+    @foreach (TipoModel Item in Model)
+    {
+        <div mz-grid="body" scope="row">
+            <div class="col-3 col-sm-3 col-md-1 text-center">
+                <strong>@Item.NuOrden</strong>
+            </div>
+            <div class="col-9 col-sm-9 col-md-9">
+                <div class="d-flex flex-column justify-content-start">
+                    <span class="fs-6 text-dark">
+                        @Html2.StateRow(Item.CoEstReg)
+                        @if (Item.FlDefault == 1)
+                        {
+                            @(new IconModel(IconType.General.Default) { Title = "Item por defecto", OtherCss = "ms-1" }.Get())
+                        }
+                        @Item.NoTipo
+
+                        @if (Item.CoGrupoPadre > 0)
+                        {
+                            <span> #items => </span><var>@Item.QtHijo</var>
+                        }
+                    </span>
+                    @if (Item.NoSigla.NoNulo())
+                    {
+                        <span class="fs-7 text-muted">@Item.NoSigla</span>
+                    }
+                    @if (Item.NoValor.NoNulo())
+                    {
+                        <span class="fs-7 text-muted">Valor: @Item.NoValor</span>
+                    }
+                </div>
+            </div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3">Color:</div>
+            <div class="col-7 col-sm-7 col-md-1">
+                @if (Item.NoColor.NoNulo())
+                {
+                    <span style="background-color:@Item.NoColor" class="bullet bullet-dot  h-15px w-15px me-5"></span>
+                }
+            </div>
+            <div class="col-sm-2 col-2 col-md-1">
+                <div is="mz-menu" data-mz-nmspc="tipo">
+                    <ul>
+                        <li skin="edit"><a data-codigo='@Html2.Codigo(new {Item.CoEmpresa,  Item.CoGrupo,  Item.CoTipo, CoEstadoPagina = EnuCommon.CoEstadoPagina.Edicion})'></a></li>
+                        @if (Item.FlGeneral == 0)
+                        {
+                            <li skin="check"><a data-codigo='@Html2.Codigo(new {Item.CoEmpresa,  Item.CoGrupo,  Item.CoTipo,  Item.CoEstReg})'></a></li>
+                            <li skin="delete"><a data-codigo='@Html2.Codigo(new { Item.CoEmpresa, Item.CoGrupo,  Item.CoTipo})'></a></li>
+                            <li skin="check"><a data-mz-cmd="default" data-codigo='@Html2.Codigo(new {Item.CoEmpresa,  Item.CoGrupo,  Item.CoTipo, CoEstReg = Item.FlDefault, FlDefault = (Item.FlDefault==1?0:1) })'>Por defecto</a></li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+    }
+
+
+
+}
+@Model.Pager()

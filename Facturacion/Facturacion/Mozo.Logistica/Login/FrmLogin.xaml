@@ -1,0 +1,30 @@
+﻿<Window x:Class="Mozo.Logistica.Login.FrmLogin"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Mozo.Logistica.Login"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="Login" Height="200" Width="205">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="4*"  />
+            <ColumnDefinition Width="1*"  />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Column="1" Grid.Row="1"  >
+            <TextBox Margin="0,0,0,10"  Tag="Usuario" Name="NoUsuario" Text="mbalcazar" />
+            <PasswordBox  Tag="Clave"  Name="NoClave" Password="123456" />
+        </StackPanel>
+        <Button Grid.Column="1" Grid.Row="2"  Content="Ingresar" Name="BtnIngresa" Click="BtnIngresa_Click" />
+        <!--<PasswordBox Grid.Column="1" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="49,15,0,0" Grid.Row="3" VerticalAlignment="Top" Width="120"/>-->
+    </Grid>
+</Window>

@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\AppComun\Mozo.Bl\Mozo.Model.csproj" />
+    <ProjectReference Include="..\..\AppComun\Mozo.Comun.Helper\Mozo.Comun.Helper.csproj" />
+    <ProjectReference Include="..\MaestroBusiness\Mozo.MaestroBusiness.csproj" />
+    <ProjectReference Include="..\Mozo.CreditoBusiness\Mozo.CreditoBusiness.csproj" />
+    <ProjectReference Include="..\Mozo.InventarioData\Mozo.InventarioData.csproj" />
+    <ProjectReference Include="..\PermisoBusiness\Mozo.SeguridadBusiness.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Controls\MzDataGridModel.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+
+</Project>

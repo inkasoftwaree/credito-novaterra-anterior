@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\AppComun\Mozo.Bl\Mozo.Model.csproj" />
+    <ProjectReference Include="..\..\AppComun\Mozo.Comun.Data\Mozo.Comun.Data.csproj" />
+    <ProjectReference Include="..\..\AppComun\Mozo.Comun.Helper\Mozo.Comun.Helper.csproj" />
+    <ProjectReference Include="..\Mozo.InventarioData\Mozo.InventarioData.csproj" />
+  </ItemGroup>
+
+</Project>

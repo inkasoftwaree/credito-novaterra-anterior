@@ -1,0 +1,60 @@
+The view 'CompraGetById' was not found. The following locations were searched:
+/Areas/Maestro/Views/ConfigModule/CompraGetById.cshtml
+/Areas/Maestro/Views/Shared/CompraGetById.cshtml
+/Views/Shared/CompraGetById.cshtml
+/Pages/Shared/CompraGetById.cshtml 12:51:18
+Status: 500
+Instance: /Maestro/ConfigModule/CompraGetById
+Type: internal-server-error
+Detail: System.InvalidOperationException: The view 'CompraGetById' was not found. The following locations were searched:
+/Areas/Maestro/Views/ConfigModule/CompraGetById.cshtml
+/Areas/Maestro/Views/Shared/CompraGetById.cshtml
+/Views/Shared/CompraGetById.cshtml
+/Pages/Shared/CompraGetById.cshtml
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 131
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__7_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 179
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-84baae86fc5e292b8c38de73cfbf1a8b-37af8aae14a334f2-00
+The view 'CompraGetById' was not found. The following locations were searched:
+/Areas/Maestro/Views/ConfigModule/CompraGetById.cshtml
+/Areas/Maestro/Views/Shared/CompraGetById.cshtml
+/Views/Shared/CompraGetById.cshtml
+/Pages/Shared/CompraGetById.cshtml 12:52:46
+Status: 500
+Instance: /Maestro/ConfigModule/CompraGetById
+Type: internal-server-error
+Detail: System.InvalidOperationException: The view 'CompraGetById' was not found. The following locations were searched:
+/Areas/Maestro/Views/ConfigModule/CompraGetById.cshtml
+/Areas/Maestro/Views/Shared/CompraGetById.cshtml
+/Views/Shared/CompraGetById.cshtml
+/Pages/Shared/CompraGetById.cshtml
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 131
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__7_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 179
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-a0f81b35113329b24d2b617d6b462bf7-dd1addf7a32f4b02-00
+Object of type 'Mozo.Model.Seguridad.FilterModel' cannot be converted to type 'Mozo.Model.Maestro.FilterModel'. 12:57:42
+Status: 500
+Instance: /Maestro/Permiso/GetById
+Type: internal-server-error
+Detail: System.ArgumentException: Object of type 'Mozo.Model.Seguridad.FilterModel' cannot be converted to type 'Mozo.Model.Maestro.FilterModel'.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 131
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__7_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 179
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-f0b1dacd44b41b17e2aedae18a852f71-62fdf86d201f298e-00
+Object reference not set to an instance of an object. 16:20:17
+Status: 500
+Instance: /General/Page404
+Type: internal-server-error
+Detail: System.NullReferenceException: Object reference not set to an instance of an object.
+   at Mozo.Comun.Implement.Verify.VerifyMiddleware.Invoke(HttpContext httpContext) in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Verify\VerifyMiddleware.cs:line 131
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Mozo.Comun.Implement.Mvc.ConfigStartupMvc.<>c.<<AddMyRclConfigure>b__7_2>d.MoveNext() in I:\Desarrollo\PrjMozo\AppComun\Mozo.Comun.Implement\Mvc\ConfigStartupMvc.cs:line 203
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)...traceId: 00-7888651c2f1260add6bbc2e5090ebd9b-ed424f12069a7de0-00

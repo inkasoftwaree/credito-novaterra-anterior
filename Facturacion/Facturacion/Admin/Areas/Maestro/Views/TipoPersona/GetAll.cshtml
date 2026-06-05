@@ -1,0 +1,35 @@
+@model IEnumerable<TipoPersonaModel>
+@{
+    Layout = null;
+}
+@if (Model.Any())
+{
+    <div class="row row-cols-1 row-cols-md-2 g-2">
+        @foreach (TipoPersonaModel ItemGroup in Model.GroupBy(x => new { x.CoModulo, x.NoModulo }).Select(y => new TipoPersonaModel() { CoModulo = y.Key.CoModulo, NoModulo = y.Key.NoModulo }))
+        {
+            <div class="col">
+                <div class="card card-stretch card-bordered">
+                    <div class="card-header">
+                        <h3 class="card-title">@ItemGroup.NoModulo</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-group">
+                            @foreach (TipoPersonaModel TipoPersona in Model.Where(x => x.CoModulo == ItemGroup.CoModulo))
+                            {
+                                <li class="list-group-item bg-transparent">
+                                    <div class="form-check form-switch form-check-custom me-10">
+                                        <input data-mz-cmd="edit-tipopersona" id="@string.Concat("CoTipoPersona",TipoPersona.CoTipoPersona)" class="form-check-input h-20px w-30px edita-tipopersona" type="checkbox" value="" data-codigo='@Html2.Codigo(new  { TipoPersona.CoEmpresa,  TipoPersona.CoPersona,  TipoPersona.CoTipoPersona,  TipoPersona.CoModulo, CoEstReg= TipoPersona.CoEstReg == 1? 0: 1})' @(TipoPersona.CoEstReg == 1 ? "checked=checked" : "") />
+                                        <label class="form-check-label" for="@string.Concat("CoTipoPersona",TipoPersona.CoTipoPersona)">
+                                            @TipoPersona.NoTipoPersona
+                                        </label>
+                                    </div>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+

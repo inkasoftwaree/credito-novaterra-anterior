@@ -1,0 +1,44 @@
+﻿@model IEnumerable<ModuloUsuarioModel>
+@{
+    Layout = null;
+}
+
+@if (Model.Any())
+{
+    <div mz-grid="head">
+        <div class="col-md-3">Módulo</div>
+        <div class="col-md-4">Perfil</div>
+        <div class="col-md-2">Caduca</div>
+        <div class="col-md-2">Configuración</div>
+        <div class="col-md-1"></div>
+    </div>
+    foreach (ModuloUsuarioModel Item in Model)
+    {
+
+        <div mz-grid="body" class="@(Item.CoModulo < 0?"bg-light":"")" scope="row">           
+            <div class="col-12 col-sm-12 col-md-3 text-dark">@Item.NoModulo</div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3">Perfil:</div>
+            <div class="col-9 col-sm-9 col-md-4">@Item.NoPerfil</div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3">Caduca:</div>
+            <div class="col-7 col-sm-7 col-md-2">@Item.FeExpiracion.FechaHora()</div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3">Configuración:</div>
+            <div class="col-7 col-sm-7 col-md-2">
+                @if (Item.CoModulo == EnuSeguridad.Modulo.Facturacion.CoModulo)
+                {
+                    <button type="button" data-mz-cmd="facturacion-modulousuario" skin="config" size="icon" data-codigo='@Html2.Codigo(new {Item.CoEmpresa, Item.CoModuloUsuario})' is="mz-button"></button>
+                }                
+            </div>
+            <div class="col-sm-2 col-2 col-md-1">
+                @if (Item.CoModulo > 0)
+                {
+                    <div is="mz-menu" data-mz-nmspc="modulousuario">
+                        <ul>
+                            <li skin="edit"><a data-codigo='@Html2.Codigo(new {Item.CoEmpresa,  Item.CoModuloUsuario,  Item.CoModulo,  Item.CoPerfil,  Item.CoPersona, CoEstadoPagina = EnuCommon.CoEstadoPagina.Edicion})'></a></li>
+                            <li skin="delete"><a data-codigo='@Html2.Codigo(new {Item.CoEmpresa,  Item.CoModuloUsuario,  Item.CoModulo, Item.CoPerfil,  Item.CoPersona })'></a></li>
+                        </ul>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+}

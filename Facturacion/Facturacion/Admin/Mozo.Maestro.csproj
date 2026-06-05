@@ -1,0 +1,58 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework> 
+    <SignAssembly>false</SignAssembly>
+    <DelaySign>false</DelaySign>
+    <AssemblyName>Mozo.Maestro</AssemblyName>
+    <RootNamespace>Mozo.Maestro</RootNamespace>
+    <Authors>JACH</Authors>
+    <Company>Inkasoftware</Company>
+    <Product>Mozo</Product>
+    <Description>Módulo de Maestros</Description>
+    <UserSecretsId>44b8286d-2d48-435b-9988-778d0c82df6b</UserSecretsId>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Controllers\api\**" />
+    <Content Remove="Controllers\api\**" />
+    <EmbeddedResource Remove="Controllers\api\**" />
+    <None Remove="Controllers\api\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="Areas\Maestro\Views\Permiso\GetAll.cshtml" />
+    <Content Remove="Areas\Maestro\Views\Permiso\_ItemPermiso.cshtml" />
+    <Content Remove="Areas\Maestro\Views\TipoPersona\_TipoPersona.cshtml" />
+    <Content Remove="Areas\Maestro\Views\Tipo\GetByIdCommand.cshtml" />
+    <Content Remove="Areas\Maestro\Views\Tipo\IndexHijo.cshtml" />
+    <Content Remove="Areas\Maestro\Views\Tipo\IndexModal.cshtml" />
+    <Content Remove="wwwroot\js\area\maestro\tipo\tipo-seguridad.js" />
+  </ItemGroup>
+
+
+
+  <ItemGroup>
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="8.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="6.0.10" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <Folder Include="Areas\Maestro\Views\Area\" />
+    <Folder Include="Areas\Maestro\Views\Cargo\" />
+    <Folder Include="Log\" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\AppComun\Mozo.Bl\Mozo.Model.csproj" />
+    <ProjectReference Include="..\..\AppComun\Mozo.Comun.Helper\Mozo.Comun.Helper.csproj" />
+    <ProjectReference Include="..\..\AppComun\Mozo.Comun.Implement\Mozo.Comun.Implement.csproj" />
+  </ItemGroup>
+
+
+
+</Project>

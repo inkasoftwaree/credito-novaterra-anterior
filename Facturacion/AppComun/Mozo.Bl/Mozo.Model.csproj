@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <AssemblyName>Mozo.Model</AssemblyName>
+    <RootNamespace>Mozo.Model</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Condominio\ConsumoMovimientoModel.cs" />
+    <Compile Remove="Condominio\ServicioCalculoModel.cs" />
+    <Compile Remove="Control\IconModel.cs" />
+    <Compile Remove="Matricula\MatriculaCicloModel.cs" />
+    <Compile Remove="UploadModel.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Mozo.Comun.Helper\Mozo.Comun.Helper.csproj" />
+  </ItemGroup>
+
+</Project>

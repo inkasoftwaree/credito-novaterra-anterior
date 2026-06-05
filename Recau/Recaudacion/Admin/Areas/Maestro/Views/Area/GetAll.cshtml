@@ -1,0 +1,33 @@
+﻿@model Paging<AreaModel>
+@{Layout = null;}
+@await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+@if (Model.Any())
+{
+    <div mz-grid="head" >
+        <div class="col-md-6">Área</div>
+        <div class="col-md-5">Sigla</div>
+    </div>
+    @foreach (AreaModel item in Model)
+    {
+        <div mz-grid="body" scope="row">
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3"> Área:</div>
+            <div class="col-9 col-sm-9 col-md-6 text-dark">
+                @Html2.StateRow(item.CoEstReg)  @item.NoArea
+            </div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3"> Sigla:</div>
+            <div class="col-7 col-sm-7 col-md-5">
+                @item.NoSigla
+            </div>
+            <div class="col-sm-2 col-2 col-md-1">
+                <div is="mz-menu" data-mz-nmspc="area">
+                    <ul>
+                        <li skin="edit"><a data-codigo='@Html2.Codigo(new { item.CoEmpresa, item.CoArea, CoEstadoPagina = EnuCommon.CoEstadoPagina.Edicion})'></a></li>
+                        <li skin="check"><a data-codigo='@Html2.Codigo(new {item.CoEmpresa, item.CoArea, item.CoEstReg})'></a></li>
+                        <li skin="delete"><a data-codigo='@Html2.Codigo(new { item.CoEmpresa, item.CoArea })'></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    }
+}
+@Model.Pager()

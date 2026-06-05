@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="InventarioData.cs" />
+    <Compile Remove="LoteData.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\AppComun\Mozo.Bl\Mozo.Model.csproj" />
+    <ProjectReference Include="..\..\AppComun\Mozo.Comun.Data\Mozo.Comun.Data.csproj" />
+  </ItemGroup>
+
+</Project>

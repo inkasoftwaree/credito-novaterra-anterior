@@ -1,0 +1,16 @@
+﻿<Window x:Class="Mozo.Logistica.FrmPrincipal"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Mozo.Logistica"
+        mc:Ignorable="d"
+        Title="Principal" Height="450" Width="800" Loaded="Window_Loaded">    
+    <DockPanel>
+        <Menu Name="MnuPrincipal" DockPanel.Dock="Top">
+            <MenuItem Name="MnuMaestro" Header="Maestros" >
+                <MenuItem Name="MnuTipo" Header="Tipos" Click="MnuTipo_Click" />
+            </MenuItem>
+        </Menu>
+    </DockPanel>
+</Window>

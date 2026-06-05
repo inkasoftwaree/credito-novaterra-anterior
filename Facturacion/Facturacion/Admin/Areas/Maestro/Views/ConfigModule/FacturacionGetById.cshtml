@@ -1,0 +1,14 @@
+﻿@model (ModuloUsuarioModel, FacturacionConfigModel)
+@{
+    ModuloUsuarioModel ModuloUsuario = Model.Item1;
+    FacturacionConfigModel FacturacionConfig = Model.Item2;
+    Layout = null;
+}
+<form class="row gy-4" data-codigo='@Html2.Codigo(new {ModuloUsuario.CoEmpresa, ModuloUsuario.CoModuloUsuario})' id="FrmFacturacionGetById">
+    <label class="col-md-3 col-form-label required" for="CoLocal">Local:</label>
+    <div class="col-xl-9 col-lg-9 col-md-9">
+        <select id="CoLocal" name="CoLocal" data-type="int" class="form-select" required="required" asp-items="@ViewBag.LocalList">
+            <option value=""></option>
+        </select>
+    </div>
+</form>

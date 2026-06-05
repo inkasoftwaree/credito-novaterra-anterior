@@ -1,0 +1,24 @@
+﻿@model ModuloUsuarioModel
+@{
+    Layout = null;
+    ContentModel Content = new ContentModel()
+    {
+        Id = "ModuloUsuario"      
+    };
+}
+
+<div id="Content@(Content.Id)Container" class="card card-px-0" data-codigo='@Html2.Codigo(new { Model.CoEmpresa,  Model.CoPersona, CoEstadoPagina = EnuCommon.CoEstadoPagina.Nuevo })'>
+    <div class="card-header" style="min-height:auto!important">
+        <div class="card-title">
+            <div class="fw-bolder fs-2"> Módulos asignados</div>
+        </div>
+        <div class="card-toolbar">
+            <button type="button" id="Btn@(Content.Id)Nuevo" title="Asignar Roles" accesskey="N" data-codigo='@Html2.Codigo(new {Model.CoEmpresa, Model.CoModulo, Model.CoPerfil, Model.CoPersona, CoEstadoPagina = EnuCommon.CoEstadoPagina.Nuevo })' skin="new" is="mz-button"></button>
+        </div>
+    </div>
+    <div id="All@(Content.Id)Container" class="card-body" style="padding-right:1rem; padding-left:1rem;">
+    </div>
+</div>
+
+
+

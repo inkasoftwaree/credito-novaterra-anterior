@@ -1,0 +1,24 @@
+@model PersonaModel
+@{
+    Layout = null;
+    ToolbarModel Toolbar = new ToolbarModel()
+    {
+        Id = "TipoPersona",
+        //Title = new() { TxTitle = "Tipos", TxDescription = "Tablas maestras" },
+        //Filter = new() { TxTitle = "Opciones de busqueda" }
+    };
+}
+@await Component.InvokeAsync("ModalPageTitle", new TitleModalModel()
+{
+    TxTitle = "Roles",
+    TxDescription = "Actualizar Roles",
+    BreadCrumbModalItemList = new List<BreadCrumbModalItemModel>() { new BreadCrumbModalItemModel() {TxTitle = @Model.NoNombreCompleto}
+    }
+})
+<form class="row gy-4"  id="Frm@(Toolbar.Id)Index">   
+    <div id="All@(Toolbar.Id)Container" class="pt-2" data-codigo='@Html2.Codigo(new { Model.CoEmpresa, Model.CoPersona })'>
+    </div>
+</form>
+
+
+

@@ -1,0 +1,25 @@
+﻿@model Paging<CargoModel>
+@{Layout = null;}
+@await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+@if (Model.Any())
+{
+    <div mz-grid="body" scope="row">
+
+        @foreach (CargoModel item in Model)
+        {
+
+            <div class="col-md-3">
+                @item.NoCargo
+                <div is="mz-menu" data-mz-nmspc="cargo">
+                    <ul>
+                        <li skin="edit"><a data-codigo='@Html2.Codigo(new { item.CoEmpresa, item.CoCargo, CoEstadoPagina = EnuCommon.CoEstadoPagina.Edicion })'></a></li>
+                        <li skin="check"><a data-codigo='@Html2.Codigo(new { item.CoEmpresa, item.CoCargo, item.CoEstReg })'></a></li>
+                        <li skin="delete"><a data-codigo='@Html2.Codigo(new { item.CoEmpresa, item.CoCargo })'></a></li>
+                    </ul>
+                </div>
+            </div>
+        }
+    </div>
+
+}
+@Model.Pager()

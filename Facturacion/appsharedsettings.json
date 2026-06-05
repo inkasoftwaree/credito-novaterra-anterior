@@ -1,0 +1,51 @@
+{
+  "ConnectionStrings": {
+    //"CnMozo": "Data Source=ROP0193\\SQLEXPRESS;Initial Catalog=Logistica;User ID=sa;Password=Gl@ria2010"
+	"CnMozo": "Data Source=PC001\\SQLEXPRESS;Initial Catalog=Logistica;User ID=sa;Password=Gl@ria2010"
+	//"CnMozo": "Data Source=TABLE1\\SQLEXPRESS;Initial Catalog=Logistica;User ID=sa;Password=Gl@ria2010"	
+  },
+ "AppSettings": {
+	"FolderRoot":"D:\\PrjMozo",	
+	//"FolderRoot":"I:\\Desarrollo\\PrjMozo",	
+	"FolderTemporary": "Temporary",
+	"FolderDocument": "Document",
+	"FolderResource": "Resource",
+	"CoEmpresaPrincipal": "1"
+  },
+  "Server":{
+	"Name": "localhost",
+	"IsHttps": false,
+	"Api":{
+		"Seguridad": "Mozo.ApiSeguridad",
+		"Maestro": "Mozo.ApiMaestro",
+		"Empresa": "Mozo.ApiEmpresa",
+		"Condominio": "Mozo.ApiCondominio",
+		"Biblioteca": "Mozo.ApiBiblioteca",
+		"Soporte": "Mozo.ApiSoporte",		
+		"Expediente": "Mozo.ApiExpediente",
+		
+		"Contabilidad": "Mozo.ApiContabilidad",		
+		
+		"Inventario": "Mozo.ApiFacturacion",		
+		"Facturacion": "Mozo.ApiFacturacion", //Fantasma: contiene venta, contabilidad, compra e inventario//
+		
+		
+		"Matricula": "Mozo.ApiMatricula",
+		"Credito": "Mozo.ApiCredito",
+		"Urbano": "Mozo.ApiUrbano"
+	}
+  },
+  "JwtBearerTokenSettings": {
+    "SecretKey": "01EF7A76-E2B2-4150-B42E-8B7D9D1A7811",
+    "Audience": "http://localhost:65302",
+    "Issuer": "http://localhost:65302",
+    "ExpiryTimeInMinute": 200
+  },
+  "EmailSenderOptions": {
+    "Port": "587",
+    "Password": "gxkcstmxrvcykadc",
+    "EnableSsl": "true",
+    "Email": "inkasoftwaree@gmail.com",
+    "Host": "smtp.gmail.com"
+  }
+}

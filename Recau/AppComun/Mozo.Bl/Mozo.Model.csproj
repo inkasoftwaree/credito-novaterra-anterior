@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>Mozo.Model</AssemblyName>
+    <RootNamespace>Mozo.Model</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Condominio\ConsumoMovimientoModel.cs" />
+    <Compile Remove="Condominio\ServicioCalculoModel.cs" />
+    <Compile Remove="Matricula\MatriculaCicloModel.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Mozo.Comun.Helper\Mozo.Comun.Helper.csproj" />
+  </ItemGroup>
+
+</Project>
